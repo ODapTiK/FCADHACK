@@ -1,0 +1,25 @@
+version: '3.4'
+
+services:
+  app:
+    image: eventapp:release
+    build:
+      context: .
+      dockerfile: EventApp.WebAPI/Dockerfile
+    ports:
+      - "5173:8080"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ConnectionStrings__DefaultConnection=Server=localhost;Port=5432;Database=EventAppDB;Username=postgres;Password=ramazan225
+    depends_on:
+      - db
+
+  db:
+    image: postgres:13
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_DB: EventAppDB
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ramazan225
+

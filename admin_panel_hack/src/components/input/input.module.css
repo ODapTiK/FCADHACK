@@ -1,0 +1,6 @@
+.wrapper {
+    width: min(100%, 90vw);
+    height: 70px;
+    display: flex;
+    flex-direction: column;
+}

@@ -1,0 +1,193 @@
+2024-12-21 10:18:28.705 +03:00 [INF] User profile is available. Using 'C:\Users\CVS\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2024-12-21 10:18:29.210 +03:00 [ERR] Hosting failed to start
+System.Net.Sockets.SocketException (10049): Требуемый адрес для своего контекста неверен.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.ListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindAsync(ListenOptions[] listenOptions, AddressBindContext context, Func`2 useHttps, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2024-12-21 10:18:47.670 +03:00 [INF] User profile is available. Using 'C:\Users\CVS\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2024-12-21 10:18:47.955 +03:00 [ERR] Hosting failed to start
+System.Net.Sockets.SocketException (10049): Требуемый адрес для своего контекста неверен.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.ListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindAsync(ListenOptions[] listenOptions, AddressBindContext context, Func`2 useHttps, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2024-12-21 10:19:12.716 +03:00 [INF] User profile is available. Using 'C:\Users\CVS\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2024-12-21 10:19:13.514 +03:00 [INF] Now listening on: https://localhost:7213
+2024-12-21 10:19:13.514 +03:00 [INF] Now listening on: http://localhost:5000
+2024-12-21 10:19:13.608 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2024-12-21 10:19:13.609 +03:00 [INF] Hosting environment: Development
+2024-12-21 10:19:13.609 +03:00 [INF] Content root path: C:\Users\CVS\source\repos\FCADHACK\FCADHACK.Backend\FCADHACK.WebAPI
+2024-12-21 10:19:14.347 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7213/ - null null
+2024-12-21 10:19:14.645 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7213/ - 301 0 null 308.0241ms
+2024-12-21 10:19:14.655 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7213/index.html - null null
+2024-12-21 10:19:14.780 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7213/index.html - 200 null text/html;charset=utf-8 124.8849ms
+2024-12-21 10:19:14.796 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7213/swagger-ui.css - null null
+2024-12-21 10:19:14.796 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7213/index.css - null null
+2024-12-21 10:19:14.797 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7213/swagger-ui-bundle.js - null null
+2024-12-21 10:19:14.814 +03:00 [INF] Sending file. Request path: '/index.css'. Physical path: 'N/A'
+2024-12-21 10:19:14.814 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7213/index.css - 200 202 text/css 18.1571ms
+2024-12-21 10:19:14.835 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7213/swagger-ui-standalone-preset.js - null null
+2024-12-21 10:19:14.838 +03:00 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2024-12-21 10:19:14.846 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7213/swagger-ui.css - 200 152034 text/css 49.3005ms
+2024-12-21 10:19:14.851 +03:00 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2024-12-21 10:19:14.852 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7213/swagger-ui-standalone-preset.js - 200 230293 text/javascript 17.2336ms
+2024-12-21 10:19:14.859 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7213/index.js - null null
+2024-12-21 10:19:14.861 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7213/index.js - 200 null application/javascript;charset=utf-8 2.0557ms
+2024-12-21 10:19:14.866 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7213/_framework/aspnetcore-browser-refresh.js - null null
+2024-12-21 10:19:14.876 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7213/_vs/browserLink - null null
+2024-12-21 10:19:14.877 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7213/_framework/aspnetcore-browser-refresh.js - 200 13766 application/javascript; charset=utf-8 10.9931ms
+2024-12-21 10:19:14.898 +03:00 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2024-12-21 10:19:14.899 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7213/swagger-ui-bundle.js - 200 1452753 text/javascript 102.1819ms
+2024-12-21 10:19:15.145 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7213/_vs/browserLink - 200 null text/javascript; charset=UTF-8 269.3217ms
+2024-12-21 10:19:15.386 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7213/swagger/v1/swagger.json - null null
+2024-12-21 10:19:15.401 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7213/favicon-32x32.png - null null
+2024-12-21 10:19:15.401 +03:00 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2024-12-21 10:19:15.402 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7213/favicon-32x32.png - 200 628 image/png 1.8215ms
+2024-12-21 10:19:15.609 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7213/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 224.0324ms
+2024-12-21 10:23:31.091 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7213/Api/Admin - application/json 45
+2024-12-21 10:23:31.102 +03:00 [INF] CORS policy execution successful.
+2024-12-21 10:23:31.235 +03:00 [INF] Executing endpoint 'FCADHACK.AdminController.AddAdmin (FCADHACK.WebAPI)'
+2024-12-21 10:23:31.277 +03:00 [INF] Route matched with {action = "AddAdmin", controller = "Admin"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Guid]] AddAdmin(FCADHACK.AddAdminDTO) on controller FCADHACK.AdminController (FCADHACK.WebAPI).
+2024-12-21 10:23:31.558 +03:00 [INF] FCADHACK Request: AddAdminCommand {"Login":"admin","Password":"admin","$type":"AddAdminCommand"}
+2024-12-21 10:23:35.052 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Guid'.
+2024-12-21 10:23:35.064 +03:00 [INF] Executed action FCADHACK.AdminController.AddAdmin (FCADHACK.WebAPI) in 3781.9107ms
+2024-12-21 10:23:35.065 +03:00 [INF] Executed endpoint 'FCADHACK.AdminController.AddAdmin (FCADHACK.WebAPI)'
+2024-12-21 10:23:35.075 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7213/Api/Admin - 200 null application/json; charset=utf-8 3984.7618ms
+2024-12-21 10:24:04.348 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7213/Api/Admin - application/json 45
+2024-12-21 10:24:04.350 +03:00 [INF] CORS policy execution successful.
+2024-12-21 10:24:04.353 +03:00 [INF] Executing endpoint 'FCADHACK.AdminController.AddAdmin (FCADHACK.WebAPI)'
+2024-12-21 10:24:04.353 +03:00 [INF] Route matched with {action = "AddAdmin", controller = "Admin"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Guid]] AddAdmin(FCADHACK.AddAdminDTO) on controller FCADHACK.AdminController (FCADHACK.WebAPI).
+2024-12-21 10:24:04.359 +03:00 [INF] FCADHACK Request: AddAdminCommand {"Login":"admin","Password":"admin","$type":"AddAdminCommand"}
+2024-12-21 10:24:04.993 +03:00 [INF] Executed action FCADHACK.AdminController.AddAdmin (FCADHACK.WebAPI) in 639.1797ms
+2024-12-21 10:24:04.994 +03:00 [INF] Executed endpoint 'FCADHACK.AdminController.AddAdmin (FCADHACK.WebAPI)'
+2024-12-21 10:24:05.119 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7213/Api/Admin - 500 null application/json 772.0475ms
+2024-12-21 10:24:25.360 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7213/Api/Admin/Auth?Login=admin&Password=admin - null null
+2024-12-21 10:24:25.374 +03:00 [INF] Executing endpoint 'FCADHACK.AdminController.AuthetificateAdmin (FCADHACK.WebAPI)'
+2024-12-21 10:24:25.387 +03:00 [INF] Route matched with {action = "AuthetificateAdmin", controller = "Admin"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.String]] AuthetificateAdmin(FCADHACK.AuthAdminDTO) on controller FCADHACK.AdminController (FCADHACK.WebAPI).
+2024-12-21 10:24:25.426 +03:00 [INF] FCADHACK Request: AdminAuthentificationQuery {"Login":"admin","Password":"admin","$type":"AdminAuthentificationQuery"}
+2024-12-21 10:24:26.227 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.String'.
+2024-12-21 10:24:26.227 +03:00 [INF] Executed action FCADHACK.AdminController.AuthetificateAdmin (FCADHACK.WebAPI) in 840.2938ms
+2024-12-21 10:24:26.228 +03:00 [INF] Executed endpoint 'FCADHACK.AdminController.AuthetificateAdmin (FCADHACK.WebAPI)'
+2024-12-21 10:24:26.228 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7213/Api/Admin/Auth?Login=admin&Password=admin - 200 null text/plain; charset=utf-8 868.6094ms
+2024-12-21 10:32:50.088 +03:00 [INF] User profile is available. Using 'C:\Users\CVS\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2024-12-21 10:32:50.448 +03:00 [INF] Now listening on: http://localhost:5000
+2024-12-21 10:32:50.551 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2024-12-21 10:32:50.552 +03:00 [INF] Hosting environment: Development
+2024-12-21 10:32:50.552 +03:00 [INF] Content root path: C:\Users\CVS\source\repos\FCADHACK\FCADHACK.Backend\FCADHACK.WebAPI
+2024-12-21 10:34:19.227 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/ - null null
+2024-12-21 10:34:19.423 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/ - 301 0 null 202.5522ms
+2024-12-21 10:34:19.427 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/index.html - null null
+2024-12-21 10:34:19.532 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/index.html - 200 null text/html;charset=utf-8 105.1478ms
+2024-12-21 10:34:19.570 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger-ui.css - null null
+2024-12-21 10:34:19.574 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/index.css - null null
+2024-12-21 10:34:19.577 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/_framework/aspnetcore-browser-refresh.js - null null
+2024-12-21 10:34:19.577 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/index.js - null null
+2024-12-21 10:34:19.581 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/index.js - 200 null application/javascript;charset=utf-8 3.9731ms
+2024-12-21 10:34:19.585 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger-ui-standalone-preset.js - null null
+2024-12-21 10:34:19.600 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger-ui-bundle.js - null null
+2024-12-21 10:34:19.603 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/_framework/aspnetcore-browser-refresh.js - 200 13766 application/javascript; charset=utf-8 26.3313ms
+2024-12-21 10:34:19.635 +03:00 [INF] Sending file. Request path: '/index.css'. Physical path: 'N/A'
+2024-12-21 10:34:19.639 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/index.css - 200 202 text/css 65.7135ms
+2024-12-21 10:34:19.667 +03:00 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2024-12-21 10:34:19.667 +03:00 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2024-12-21 10:34:19.676 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger-ui.css - 200 152034 text/css 105.5861ms
+2024-12-21 10:34:19.676 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger-ui-standalone-preset.js - 200 230293 text/javascript 90.2356ms
+2024-12-21 10:34:19.677 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/_vs/browserLink - null null
+2024-12-21 10:34:19.682 +03:00 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2024-12-21 10:34:19.683 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger-ui-bundle.js - 200 1452753 text/javascript 92.5794ms
+2024-12-21 10:34:19.737 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/_vs/browserLink - 200 null text/javascript; charset=UTF-8 60.0198ms
+2024-12-21 10:34:19.978 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - null null
+2024-12-21 10:34:20.018 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/favicon-32x32.png - null null
+2024-12-21 10:34:20.019 +03:00 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2024-12-21 10:34:20.019 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/favicon-32x32.png - 200 628 image/png 1.1161ms
+2024-12-21 10:34:20.163 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 184.5264ms
+2024-12-21 10:34:29.091 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/Api/Admin/Auth?Login=admin&Password=admin - application/json null
+2024-12-21 10:34:29.200 +03:00 [INF] Executing endpoint 'FCADHACK.AdminController.AuthetificateAdmin (FCADHACK.WebAPI)'
+2024-12-21 10:34:29.245 +03:00 [INF] Route matched with {action = "AuthetificateAdmin", controller = "Admin"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.String]] AuthetificateAdmin(FCADHACK.AuthAdminDTO) on controller FCADHACK.AdminController (FCADHACK.WebAPI).
+2024-12-21 10:34:34.636 +03:00 [INF] FCADHACK Request: AdminAuthentificationQuery {"Login":"admin","Password":"admin","$type":"AdminAuthentificationQuery"}
+2024-12-21 10:34:37.928 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.String'.
+2024-12-21 10:34:37.934 +03:00 [INF] Executed action FCADHACK.AdminController.AuthetificateAdmin (FCADHACK.WebAPI) in 8684.1241ms
+2024-12-21 10:34:37.935 +03:00 [INF] Executed endpoint 'FCADHACK.AdminController.AuthetificateAdmin (FCADHACK.WebAPI)'
+2024-12-21 10:34:37.947 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/Api/Admin/Auth?Login=admin&Password=admin - 200 null text/plain; charset=utf-8 8855.7101ms
+2024-12-21 10:34:40.636 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/Api/FiltrationRule - application/json null
+2024-12-21 10:34:40.715 +03:00 [INF] Executing endpoint 'FCADHACK.FiltrationRuleController.GetFiltrationRules (FCADHACK.WebAPI)'
+2024-12-21 10:34:40.721 +03:00 [INF] Route matched with {action = "GetFiltrationRules", controller = "FiltrationRule"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[FCADHACK.FiltrationRulesVM]] GetFiltrationRules() on controller FCADHACK.FiltrationRuleController (FCADHACK.WebAPI).
+2024-12-21 10:34:40.724 +03:00 [INF] FCADHACK Request: GetFiltrationRulesQuery {"$type":"GetFiltrationRulesQuery"}
+2024-12-21 10:34:49.407 +03:00 [INF] Executed action FCADHACK.FiltrationRuleController.GetFiltrationRules (FCADHACK.WebAPI) in 8685.8806ms
+2024-12-21 10:34:49.408 +03:00 [INF] Executed endpoint 'FCADHACK.FiltrationRuleController.GetFiltrationRules (FCADHACK.WebAPI)'
+2024-12-21 10:34:49.447 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/Api/FiltrationRule - 500 null application/json 8810.7249ms
+2024-12-21 10:34:49.526 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/Api/FiltrationRule - application/json null
+2024-12-21 10:34:49.536 +03:00 [INF] Executing endpoint 'FCADHACK.FiltrationRuleController.GetFiltrationRules (FCADHACK.WebAPI)'
+2024-12-21 10:34:49.537 +03:00 [INF] Route matched with {action = "GetFiltrationRules", controller = "FiltrationRule"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[FCADHACK.FiltrationRulesVM]] GetFiltrationRules() on controller FCADHACK.FiltrationRuleController (FCADHACK.WebAPI).
+2024-12-21 10:34:49.538 +03:00 [INF] FCADHACK Request: GetFiltrationRulesQuery {"$type":"GetFiltrationRulesQuery"}
+2024-12-21 10:34:57.756 +03:00 [INF] Executed action FCADHACK.FiltrationRuleController.GetFiltrationRules (FCADHACK.WebAPI) in 8219.0833ms
+2024-12-21 10:34:57.757 +03:00 [INF] Executed endpoint 'FCADHACK.FiltrationRuleController.GetFiltrationRules (FCADHACK.WebAPI)'
+2024-12-21 10:34:57.779 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/Api/FiltrationRule - 500 null application/json 8252.9029ms
+2024-12-21 10:35:23.443 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/Api/DataSource - application/json null
+2024-12-21 10:35:23.447 +03:00 [INF] Executing endpoint 'FCADHACK.DataSourceController.GetDataSources (FCADHACK.WebAPI)'
+2024-12-21 10:35:23.452 +03:00 [INF] Route matched with {action = "GetDataSources", controller = "DataSource"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[FCADHACK.DataSourcesVM]] GetDataSources() on controller FCADHACK.DataSourceController (FCADHACK.WebAPI).
+2024-12-21 10:35:23.457 +03:00 [INF] FCADHACK Request: GetSourcesQuery {"$type":"GetSourcesQuery"}
+2024-12-21 10:35:23.586 +03:00 [INF] Executing OkObjectResult, writing value of type 'FCADHACK.DataSourcesVM'.
+2024-12-21 10:35:23.591 +03:00 [INF] Executed action FCADHACK.DataSourceController.GetDataSources (FCADHACK.WebAPI) in 138.8246ms
+2024-12-21 10:35:23.591 +03:00 [INF] Executed endpoint 'FCADHACK.DataSourceController.GetDataSources (FCADHACK.WebAPI)'
+2024-12-21 10:35:23.592 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/Api/DataSource - 200 null application/json; charset=utf-8 149.4359ms
+2024-12-21 10:35:23.625 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/Api/DataSource - application/json null
+2024-12-21 10:35:23.626 +03:00 [INF] Executing endpoint 'FCADHACK.DataSourceController.GetDataSources (FCADHACK.WebAPI)'
+2024-12-21 10:35:23.626 +03:00 [INF] Route matched with {action = "GetDataSources", controller = "DataSource"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[FCADHACK.DataSourcesVM]] GetDataSources() on controller FCADHACK.DataSourceController (FCADHACK.WebAPI).
+2024-12-21 10:35:23.627 +03:00 [INF] FCADHACK Request: GetSourcesQuery {"$type":"GetSourcesQuery"}
+2024-12-21 10:35:23.733 +03:00 [INF] Executing OkObjectResult, writing value of type 'FCADHACK.DataSourcesVM'.
+2024-12-21 10:35:23.734 +03:00 [INF] Executed action FCADHACK.DataSourceController.GetDataSources (FCADHACK.WebAPI) in 107.5381ms
+2024-12-21 10:35:23.734 +03:00 [INF] Executed endpoint 'FCADHACK.DataSourceController.GetDataSources (FCADHACK.WebAPI)'
+2024-12-21 10:35:23.734 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/Api/DataSource - 200 null application/json; charset=utf-8 109.5441ms
+2024-12-21 10:35:56.770 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/Api/Support - application/json null
+2024-12-21 10:35:56.783 +03:00 [INF] Executing endpoint 'FCADHACK.SupportController.GetFilteredMessagesLog (FCADHACK.WebAPI)'
+2024-12-21 10:35:56.794 +03:00 [INF] Route matched with {action = "GetFilteredMessagesLog", controller = "Support"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[FCADHACK.FilteredMessageLogVM]] GetFilteredMessagesLog() on controller FCADHACK.SupportController (FCADHACK.WebAPI).
+2024-12-21 10:35:56.801 +03:00 [INF] FCADHACK Request: GetFilteredMessageLogQuery {"$type":"GetFilteredMessageLogQuery"}
+2024-12-21 10:35:56.846 +03:00 [INF] Executing OkObjectResult, writing value of type 'FCADHACK.FilteredMessageLogVM'.
+2024-12-21 10:35:56.860 +03:00 [INF] Executed action FCADHACK.SupportController.GetFilteredMessagesLog (FCADHACK.WebAPI) in 65.4827ms
+2024-12-21 10:35:56.860 +03:00 [INF] Executed endpoint 'FCADHACK.SupportController.GetFilteredMessagesLog (FCADHACK.WebAPI)'
+2024-12-21 10:35:56.860 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/Api/Support - 200 null application/json; charset=utf-8 90.3646ms
+2024-12-21 10:35:56.895 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/Api/Support - application/json null
+2024-12-21 10:35:56.896 +03:00 [INF] Executing endpoint 'FCADHACK.SupportController.GetFilteredMessagesLog (FCADHACK.WebAPI)'
+2024-12-21 10:35:56.896 +03:00 [INF] Route matched with {action = "GetFilteredMessagesLog", controller = "Support"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[FCADHACK.FilteredMessageLogVM]] GetFilteredMessagesLog() on controller FCADHACK.SupportController (FCADHACK.WebAPI).
+2024-12-21 10:35:56.898 +03:00 [INF] FCADHACK Request: GetFilteredMessageLogQuery {"$type":"GetFilteredMessageLogQuery"}
+2024-12-21 10:35:56.905 +03:00 [INF] Executing OkObjectResult, writing value of type 'FCADHACK.FilteredMessageLogVM'.
+2024-12-21 10:35:56.906 +03:00 [INF] Executed action FCADHACK.SupportController.GetFilteredMessagesLog (FCADHACK.WebAPI) in 10.2444ms
+2024-12-21 10:35:56.907 +03:00 [INF] Executed endpoint 'FCADHACK.SupportController.GetFilteredMessagesLog (FCADHACK.WebAPI)'
+2024-12-21 10:35:56.907 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/Api/Support - 200 null application/json; charset=utf-8 12.0281ms
+2024-12-21 10:36:03.139 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/Api/FiltrationRule - application/json null
+2024-12-21 10:36:03.140 +03:00 [INF] Executing endpoint 'FCADHACK.FiltrationRuleController.GetFiltrationRules (FCADHACK.WebAPI)'
+2024-12-21 10:36:03.140 +03:00 [INF] Route matched with {action = "GetFiltrationRules", controller = "FiltrationRule"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[FCADHACK.FiltrationRulesVM]] GetFiltrationRules() on controller FCADHACK.FiltrationRuleController (FCADHACK.WebAPI).
+2024-12-21 10:36:03.141 +03:00 [INF] FCADHACK Request: GetFiltrationRulesQuery {"$type":"GetFiltrationRulesQuery"}
+2024-12-21 10:36:11.421 +03:00 [INF] Executed action FCADHACK.FiltrationRuleController.GetFiltrationRules (FCADHACK.WebAPI) in 8281.275ms
+2024-12-21 10:36:11.422 +03:00 [INF] Executed endpoint 'FCADHACK.FiltrationRuleController.GetFiltrationRules (FCADHACK.WebAPI)'
+2024-12-21 10:36:11.453 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/Api/FiltrationRule - 500 null application/json 8314.3184ms

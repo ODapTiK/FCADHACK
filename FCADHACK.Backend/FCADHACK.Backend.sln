@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34616.47
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Core", "Core", "{E31317C9-B9AF-41FC-9BFE-FA68A7B8D26E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{D7A89776-3656-40EA-A255-D16F17632636}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Presentation", "Presentation", "{837B693B-FA83-4C9D-BC45-185C49DC94D7}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FCADHACK.Domain", "FCADHACK.Domain\FCADHACK.Domain.csproj", "{D8F51CC6-39C0-4176-91C0-2CF86DEAED36}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FCADHACK.Application", "FCADHACK.Application\FCADHACK.Application.csproj", "{E474BC7C-442D-46BE-B9E6-B5EC3ADD9AF4}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FCADHACK.Persistence", "FCADHACK.Persistence\FCADHACK.Persistence.csproj", "{2DA7DC94-8F7A-4A64-A331-1523EDA7DB2A}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FCADHACK.WebAPI", "FCADHACK.WebAPI\FCADHACK.WebAPI.csproj", "{4FB09FC9-F247-4384-82A3-66736C9C9966}"
+EndProject
+Project("{E53339B2-1760-4266-BCC7-CA923CBCF16C}") = "docker-compose", "docker-compose.dcproj", "{71A1A781-B6AC-4396-97E7-3B0CABD191B1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D8F51CC6-39C0-4176-91C0-2CF86DEAED36}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D8F51CC6-39C0-4176-91C0-2CF86DEAED36}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D8F51CC6-39C0-4176-91C0-2CF86DEAED36}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D8F51CC6-39C0-4176-91C0-2CF86DEAED36}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E474BC7C-442D-46BE-B9E6-B5EC3ADD9AF4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E474BC7C-442D-46BE-B9E6-B5EC3ADD9AF4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E474BC7C-442D-46BE-B9E6-B5EC3ADD9AF4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E474BC7C-442D-46BE-B9E6-B5EC3ADD9AF4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2DA7DC94-8F7A-4A64-A331-1523EDA7DB2A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2DA7DC94-8F7A-4A64-A331-1523EDA7DB2A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2DA7DC94-8F7A-4A64-A331-1523EDA7DB2A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2DA7DC94-8F7A-4A64-A331-1523EDA7DB2A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4FB09FC9-F247-4384-82A3-66736C9C9966}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4FB09FC9-F247-4384-82A3-66736C9C9966}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4FB09FC9-F247-4384-82A3-66736C9C9966}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4FB09FC9-F247-4384-82A3-66736C9C9966}.Release|Any CPU.Build.0 = Release|Any CPU
+		{71A1A781-B6AC-4396-97E7-3B0CABD191B1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{71A1A781-B6AC-4396-97E7-3B0CABD191B1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{71A1A781-B6AC-4396-97E7-3B0CABD191B1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{71A1A781-B6AC-4396-97E7-3B0CABD191B1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{D8F51CC6-39C0-4176-91C0-2CF86DEAED36} = {E31317C9-B9AF-41FC-9BFE-FA68A7B8D26E}
+		{E474BC7C-442D-46BE-B9E6-B5EC3ADD9AF4} = {E31317C9-B9AF-41FC-9BFE-FA68A7B8D26E}
+		{2DA7DC94-8F7A-4A64-A331-1523EDA7DB2A} = {D7A89776-3656-40EA-A255-D16F17632636}
+		{4FB09FC9-F247-4384-82A3-66736C9C9966} = {837B693B-FA83-4C9D-BC45-185C49DC94D7}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {99FEF14B-4C14-49FF-9881-FCC0B5EDF7C0}
+	EndGlobalSection
+EndGlobal

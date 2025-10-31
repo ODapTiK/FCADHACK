@@ -1,0 +1,13 @@
+.main {
+    font-family: Roboto, sans-serif;
+    width: 100vw;
+    min-height: 100vh;
+    padding: 50px 58px 40px 84px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    background: #2A2A2A;
+    color: #fff;
+    background-image: url("../../../public/bg_register.png");
+    background-size: 100% 1600px;
+}

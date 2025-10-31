@@ -1,0 +1,12 @@
+.sourceWrapper {
+    display: flex;
+    flex-direction: column;
+}
+
+.bottom {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 380px;
+}

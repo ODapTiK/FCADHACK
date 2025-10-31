@@ -1,0 +1,28 @@
+.wrapper {
+    width: 100%;
+    position: relative;
+}
+
+.inputLabel {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    font-size: 24px;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 682px;
+    gap: 30px;
+}
+
+.passwordControl {
+    position: absolute;
+    top: 50%;
+    right: 20px;
+    transform: translateY(-43%);
+    cursor: pointer;
+}

@@ -1,0 +1,66 @@
+2024-12-28 00:24:09.617 +03:00 [INF] User profile is available. Using 'C:\Users\CVS\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2024-12-28 00:24:09.984 +03:00 [INF] Now listening on: http://localhost:5000
+2024-12-28 00:24:10.045 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2024-12-28 00:24:10.045 +03:00 [INF] Hosting environment: Development
+2024-12-28 00:24:10.045 +03:00 [INF] Content root path: C:\Users\CVS\source\repos\FCADHACK\FCADHACK.Backend\FCADHACK.WebAPI
+2024-12-28 00:25:51.497 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/Api/Admin/Auth?Login=qwerty&Password=asdfgh - application/json null
+2024-12-28 00:25:51.612 +03:00 [INF] Executing endpoint 'FCADHACK.AdminController.AuthetificateAdmin (FCADHACK.WebAPI)'
+2024-12-28 00:25:51.635 +03:00 [INF] Route matched with {action = "AuthetificateAdmin", controller = "Admin"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.String]] AuthetificateAdmin(FCADHACK.AuthAdminDTO) on controller FCADHACK.AdminController (FCADHACK.WebAPI).
+2024-12-28 00:25:51.797 +03:00 [INF] FCADHACK Request: AdminAuthentificationQuery {"Login":"qwerty","Password":"asdfgh","$type":"AdminAuthentificationQuery"}
+2024-12-28 00:25:54.031 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.String'.
+2024-12-28 00:25:54.037 +03:00 [INF] Executed action FCADHACK.AdminController.AuthetificateAdmin (FCADHACK.WebAPI) in 2399.0216ms
+2024-12-28 00:25:54.038 +03:00 [INF] Executed endpoint 'FCADHACK.AdminController.AuthetificateAdmin (FCADHACK.WebAPI)'
+2024-12-28 00:25:54.050 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/Api/Admin/Auth?Login=qwerty&Password=asdfgh - 200 null text/plain; charset=utf-8 2557.3616ms
+2024-12-28 00:25:56.360 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/Api/FiltrationRule - application/json null
+2024-12-28 00:25:56.402 +03:00 [INF] Executing endpoint 'FCADHACK.FiltrationRuleController.GetFiltrationRules (FCADHACK.WebAPI)'
+2024-12-28 00:25:56.405 +03:00 [INF] Route matched with {action = "GetFiltrationRules", controller = "FiltrationRule"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[FCADHACK.FiltrationRulesVM]] GetFiltrationRules() on controller FCADHACK.FiltrationRuleController (FCADHACK.WebAPI).
+2024-12-28 00:25:56.407 +03:00 [INF] FCADHACK Request: GetFiltrationRulesQuery {"$type":"GetFiltrationRulesQuery"}
+2024-12-28 00:26:04.927 +03:00 [INF] Executed action FCADHACK.FiltrationRuleController.GetFiltrationRules (FCADHACK.WebAPI) in 8521.4585ms
+2024-12-28 00:26:04.927 +03:00 [INF] Executed endpoint 'FCADHACK.FiltrationRuleController.GetFiltrationRules (FCADHACK.WebAPI)'
+2024-12-28 00:26:04.944 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/Api/FiltrationRule - 500 null application/json 8584.7838ms
+2024-12-28 00:26:04.988 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/Api/FiltrationRule - application/json null
+2024-12-28 00:26:04.993 +03:00 [INF] Executing endpoint 'FCADHACK.FiltrationRuleController.GetFiltrationRules (FCADHACK.WebAPI)'
+2024-12-28 00:26:04.993 +03:00 [INF] Route matched with {action = "GetFiltrationRules", controller = "FiltrationRule"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[FCADHACK.FiltrationRulesVM]] GetFiltrationRules() on controller FCADHACK.FiltrationRuleController (FCADHACK.WebAPI).
+2024-12-28 00:26:04.993 +03:00 [INF] FCADHACK Request: GetFiltrationRulesQuery {"$type":"GetFiltrationRulesQuery"}
+2024-12-28 00:26:12.647 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/Api/DataSource - application/json null
+2024-12-28 00:26:12.649 +03:00 [INF] Executing endpoint 'FCADHACK.DataSourceController.GetDataSources (FCADHACK.WebAPI)'
+2024-12-28 00:26:12.653 +03:00 [INF] Route matched with {action = "GetDataSources", controller = "DataSource"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[FCADHACK.DataSourcesVM]] GetDataSources() on controller FCADHACK.DataSourceController (FCADHACK.WebAPI).
+2024-12-28 00:26:12.655 +03:00 [INF] FCADHACK Request: GetSourcesQuery {"$type":"GetSourcesQuery"}
+2024-12-28 00:26:12.710 +03:00 [INF] Executing OkObjectResult, writing value of type 'FCADHACK.DataSourcesVM'.
+2024-12-28 00:26:12.714 +03:00 [INF] Executed action FCADHACK.DataSourceController.GetDataSources (FCADHACK.WebAPI) in 60.7324ms
+2024-12-28 00:26:12.714 +03:00 [INF] Executed endpoint 'FCADHACK.DataSourceController.GetDataSources (FCADHACK.WebAPI)'
+2024-12-28 00:26:12.714 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/Api/DataSource - 200 null application/json; charset=utf-8 66.8688ms
+2024-12-28 00:26:12.732 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/Api/DataSource - application/json null
+2024-12-28 00:26:12.733 +03:00 [INF] Executing endpoint 'FCADHACK.DataSourceController.GetDataSources (FCADHACK.WebAPI)'
+2024-12-28 00:26:12.733 +03:00 [INF] Route matched with {action = "GetDataSources", controller = "DataSource"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[FCADHACK.DataSourcesVM]] GetDataSources() on controller FCADHACK.DataSourceController (FCADHACK.WebAPI).
+2024-12-28 00:26:12.734 +03:00 [INF] FCADHACK Request: GetSourcesQuery {"$type":"GetSourcesQuery"}
+2024-12-28 00:26:12.793 +03:00 [INF] Executing OkObjectResult, writing value of type 'FCADHACK.DataSourcesVM'.
+2024-12-28 00:26:12.793 +03:00 [INF] Executed action FCADHACK.DataSourceController.GetDataSources (FCADHACK.WebAPI) in 59.7282ms
+2024-12-28 00:26:12.793 +03:00 [INF] Executed endpoint 'FCADHACK.DataSourceController.GetDataSources (FCADHACK.WebAPI)'
+2024-12-28 00:26:12.793 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/Api/DataSource - 200 null application/json; charset=utf-8 60.9956ms
+2024-12-28 00:26:17.230 +03:00 [INF] Executed action FCADHACK.FiltrationRuleController.GetFiltrationRules (FCADHACK.WebAPI) in 12236.9071ms
+2024-12-28 00:26:17.231 +03:00 [INF] Executed endpoint 'FCADHACK.FiltrationRuleController.GetFiltrationRules (FCADHACK.WebAPI)'
+2024-12-28 00:26:17.247 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/Api/FiltrationRule - 500 null application/json 12259.2788ms
+2024-12-28 00:27:01.229 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/Api/Support - application/json null
+2024-12-28 00:27:01.229 +03:00 [INF] Executing endpoint 'FCADHACK.SupportController.GetFilteredMessagesLog (FCADHACK.WebAPI)'
+2024-12-28 00:27:01.234 +03:00 [INF] Route matched with {action = "GetFilteredMessagesLog", controller = "Support"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[FCADHACK.FilteredMessageLogVM]] GetFilteredMessagesLog() on controller FCADHACK.SupportController (FCADHACK.WebAPI).
+2024-12-28 00:27:01.237 +03:00 [INF] FCADHACK Request: GetFilteredMessageLogQuery {"$type":"GetFilteredMessageLogQuery"}
+2024-12-28 00:27:01.273 +03:00 [INF] Executing OkObjectResult, writing value of type 'FCADHACK.FilteredMessageLogVM'.
+2024-12-28 00:27:01.280 +03:00 [INF] Executed action FCADHACK.SupportController.GetFilteredMessagesLog (FCADHACK.WebAPI) in 45.8878ms
+2024-12-28 00:27:01.280 +03:00 [INF] Executed endpoint 'FCADHACK.SupportController.GetFilteredMessagesLog (FCADHACK.WebAPI)'
+2024-12-28 00:27:01.280 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/Api/Support - 200 null application/json; charset=utf-8 51.5178ms
+2024-12-28 00:27:01.302 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/Api/Support - application/json null
+2024-12-28 00:27:01.302 +03:00 [INF] Executing endpoint 'FCADHACK.SupportController.GetFilteredMessagesLog (FCADHACK.WebAPI)'
+2024-12-28 00:27:01.302 +03:00 [INF] Route matched with {action = "GetFilteredMessagesLog", controller = "Support"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[FCADHACK.FilteredMessageLogVM]] GetFilteredMessagesLog() on controller FCADHACK.SupportController (FCADHACK.WebAPI).
+2024-12-28 00:27:01.304 +03:00 [INF] FCADHACK Request: GetFilteredMessageLogQuery {"$type":"GetFilteredMessageLogQuery"}
+2024-12-28 00:27:01.309 +03:00 [INF] Executing OkObjectResult, writing value of type 'FCADHACK.FilteredMessageLogVM'.
+2024-12-28 00:27:01.310 +03:00 [INF] Executed action FCADHACK.SupportController.GetFilteredMessagesLog (FCADHACK.WebAPI) in 7.0235ms
+2024-12-28 00:27:01.310 +03:00 [INF] Executed endpoint 'FCADHACK.SupportController.GetFilteredMessagesLog (FCADHACK.WebAPI)'
+2024-12-28 00:27:01.310 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/Api/Support - 200 null application/json; charset=utf-8 8.4626ms
+2024-12-28 00:27:09.541 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/Api/FiltrationRule - application/json null
+2024-12-28 00:27:09.543 +03:00 [INF] Executing endpoint 'FCADHACK.FiltrationRuleController.GetFiltrationRules (FCADHACK.WebAPI)'
+2024-12-28 00:27:09.543 +03:00 [INF] Route matched with {action = "GetFiltrationRules", controller = "FiltrationRule"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[FCADHACK.FiltrationRulesVM]] GetFiltrationRules() on controller FCADHACK.FiltrationRuleController (FCADHACK.WebAPI).
+2024-12-28 00:27:09.544 +03:00 [INF] FCADHACK Request: GetFiltrationRulesQuery {"$type":"GetFiltrationRulesQuery"}
+2024-12-28 00:27:21.872 +03:00 [INF] Executed action FCADHACK.FiltrationRuleController.GetFiltrationRules (FCADHACK.WebAPI) in 12329.2844ms
+2024-12-28 00:27:21.873 +03:00 [INF] Executed endpoint 'FCADHACK.FiltrationRuleController.GetFiltrationRules (FCADHACK.WebAPI)'
+2024-12-28 00:27:21.897 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/Api/FiltrationRule - 500 null application/json 12355.8377ms
